@@ -37,3 +37,10 @@
 ## 테스트
 - Test Coverage는 Intellij 기준 90% 이상을 유지한다.
 - 모든 테스트 코드는 `@DisplayName`으로 테스트 설명을 명시한다.
+
+## 배포
+- 배포시 마다, RELEASE VERSION을 README.md에 작성한다.
+    - A.B.C
+    - A: 새로운 배포
+    - B: 새로운 기능
+    - C: PR Merge
